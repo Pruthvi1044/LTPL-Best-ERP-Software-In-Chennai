@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best ERP Software in Chennai</title>
+
+<style>
+/* --------------------- THEME COLORS ----------------------- */
+:root {
+    --primary-dark:#002D55;
+    --brand-blue:#0057A8;
+    --gradient-top:#9CE3FF;
+    --gradient-mid:#C7F1FF;
+    --gradient-bottom:#A8E9FF;
+    --heading:#002D55;
+    --sub:#00396C;
+    --text:#4C6A88;
+    --card:#fff;
+    --border:#DCECF7;
+    --accent:#71C7E7;
+    --radius:14px;
+    --shadow:0 6px 20px rgba(0,0,0,0.08);
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#F5FBFF;
+    margin:0;
+    color:var(--text);
+}
+section{padding:70px 10%;}
+h1,h2,h3{color:var(--heading);}
+
+.btn{
+    background:var(--brand-blue);
+    color:#fff;
+    border-radius:var(--radius);
+    padding:12px 30px;
+    border:none;
+    cursor:pointer;
+    transition:0.3s;
+}
+.btn:hover{
+    background:var(--primary-dark);
+}
+
+/* Scroll Animations */
+.fade{
+    opacity:0;
+    transform:translateY(40px);
+    transition:.7s ease-out;
+}
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    gap:25px;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+
+/* Card */
+.card{
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:25px;
+    border:1px solid var(--border);
+    box-shadow:var(--shadow);
+}
+
+/* Form Card */
+.form-card{
+    background:#fff;
+    padding:30px;
+    box-shadow:var(--shadow);
+    border-radius:var(--radius);
+    width:100%;
+}
+.form-card input, .form-card select{
+    width:100%;
+    padding:12px;
+    margin-bottom:12px;
+    border-radius:var(--radius);
+    border:1px solid var(--border);
+}
+
+/* Image boxes */
+.img-box{
+    height:260px;
+    background:#ccc;
+    border-radius:var(--radius);
+    background-size:cover;
+    background-position:center;
+}
+
+/* Icons */
+.icon{
+    height:55px;
+}
+
+/* KPI Numbers */
+.kpi{
+    font-size:36px;
+    font-weight:700;
+    color:var(--brand-blue);
+}
+
+/* Modal Styles */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.modal-overlay.open {
+    opacity: 1;
+}
+.modal-content {
+    background: #fff;
+    padding: 30px;
+    border-radius: var(--radius);
+    width: 90%;
+    max-width: 450px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.modal-content input, .modal-content select {
+    width:100%;
+    padding:12px;
+    margin-bottom:12px;
+    border-radius:var(--radius);
+    border:1px solid var(--border);
+}
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+}
+
+/* Module Section Specifics */
+.module-list {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+.module-list li {
+    margin-bottom: 15px;
+    padding-left: 35px;
+    position: relative;
+    font-size: 18px;
+    color: var(--sub);
+}
+.module-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--brand-blue);
+    font-weight: 900;
+    font-size: 20px;
+}
+
+/* Partner Logos */
+.logo-slider {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    padding: 20px 0;
+}
+.logo-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 20s linear infinite;
+}
+.logo-track:hover {
+    animation-play-state: paused;
+}
+.partner-logo {
+    height: 80px;
+    width: auto;
+    margin: 0 40px;
+    object-fit: contain;
+}
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+</style>
+</head>
+<body>
+
+
+<!-- ===================== HERO ===================== -->
+<section style="background:linear-gradient(180deg,var(--gradient-top),var(--gradient-mid));">
+    <div class="grid">
+        <div class="fade">
+            <h1>Best ERP Software in Chennai</h1>
+            <p>Automate Finance, Inventory, HR, Sales & Operations with a powerful ERP solution designed for Chennai businesses.</p>
+
+            <button class="btn" onclick="openModal()" style="margin-top:20px;">Get Free Consultation</button>
+        </div>
+
+        <div class="fade">
+            <img src="imgaes/Desktop 590x400 2.png" style="width:100%;border-radius:var(--radius);box-shadow:var(--shadow);">
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================== PARTNER LOGOS ===================== -->
+<section>
+    <h2>Our Business Associates</h2>
+    <div class="logo-slider fade">
+        <div class="logo-track">
+            <!-- Set 1 -->
+            <img src="imgaes/client1.png" class="partner-logo" />
+            <img src="imgaes/client2.png" class="partner-logo" />
+            <img src="imgaes/client3.png" class="partner-logo" />
+            <img src="imgaes/client4.png" class="partner-logo" />
+            <img src="imgaes/client5.png" class="partner-logo" />
+            <!-- Set 2 (Duplicate for seamless loop) -->
+            <img src="imgaes/client1.png" class="partner-logo" />
+            <img src="imgaes/client2.png" class="partner-logo" />
+            <img src="imgaes/client3.png" class="partner-logo" />
+            <img src="imgaes/client4.png" class="partner-logo" />
+            <img src="imgaes/client5.png" class="partner-logo" />
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================== PROBLEM + SOLUTION ===================== -->
+<section>
+    <div class="grid">
+        <div class="fade">
+            <img src="https://via.placeholder.com/400x300" style="width:100%;border-radius:var(--radius);">
+        </div>
+
+        <div class="fade">
+            <h2>Business Challenges Without ERP</h2>
+            <ul>
+                <li>Manual entries & errors</li>
+                <li>Lack of real-time inventory updates</li>
+                <li>Slow billing & accounting</li>
+                <li>No central system for departments</li>
+                <li>Delayed reporting & analysis</li>
+            </ul>
+
+            <h3>How Our ERP Helps</h3>
+            <ul>
+                <li>Automated workflows</li>
+                <li>Real-time tracking</li>
+                <li>Integrated CRM, HR, Inventory</li>
+                <li>Instant reports & dashboards</li>
+                <li>Cloud or On-Prem deployment</li>
+            </ul>
+
+            <button class="btn">Try Chennai's #1 ERP</button>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================== ERP MODULES ===================== -->
+<section>
+    <h2>Custom-Built ERP Modules</h2>
+    <div class="grid">
+        <div class="card fade"><img class="icon" src="https://via.placeholder.com/60"><h3>Finance & Accounting</h3><p>GST Billing, Ledger, P&L, Balance Sheet</p></div>
+        <div class="card fade"><img class="icon" src="https://via.placeholder.com/60"><h3>Inventory</h3><p>Stock, Purchase, Warehouse</p></div>
+        <div class="card fade"><img class="icon" src="https://via.placeholder.com/60"><h3>Sales & CRM</h3><p>Leads, Quotations, Follow-ups</p></div>
+        <div class="card fade"><img class="icon" src="https://via.placeholder.com/60"><h3>HR & Payroll</h3><p>Attendance, Salary, Shifts</p></div>
+        <div class="card fade"><img class="icon" src="https://via.placeholder.com/60"><h3>Manufacturing</h3><p>BOM, Work Orders, Production</p></div>
+        <div class="card fade"><img class="icon" src="https://via.placeholder.com/60"><h3>Reports</h3><p>Smart dashboards</p></div>
+    </div>
+</section>
+
+
+<!-- ===================== WHY CHOOSE US ===================== -->
+<section>
+    <h2>Why Chennai Businesses Choose Us</h2>
+    <div class="grid">
+        <div class="card fade">Local Chennai Support</div>
+        <div class="card fade">Fast Implementation</div>
+        <div class="card fade">Tamil Nadu Industry Expertise</div>
+        <div class="card fade">100% Customizable ERP</div>
+        <div class="card fade">Secure Cloud/Server</div>
+        <div class="card fade">99.9% Uptime</div>
+    </div>
+
+    <div class="grid" style="margin-top:40px;text-align:center;">
+        <div><div class="kpi fade">16</div>Years Experience</div>
+        <div><div class="kpi fade">500+</div>Clients</div>
+        <div><div class="kpi fade">98%</div>Success Rate</div>
+        <div><div class="kpi fade">4</div>City Support</div>
+    </div>
+</section>
+
+
+<!-- ===================== FIND YOUR ERP MODULE ===================== -->
+<section>
+    <div class="grid" style="align-items:center;">
+        <div class="fade">
+            <h2>Not Sure Which ERP Modules You Need?</h2>
+            <ul class="module-list">
+                <li>Custom Modules</li>
+                <li>Industry-Specific ERP</li>
+                <li>AI-powered reporting</li>
+                <li>Offline + Online hybrid support</li>
+            </ul>
+            <button class="btn" onclick="openModal()">Get ERP Recommendation</button>
+        </div>
+
+        <div class="fade">
+            <img src="https://via.placeholder.com/500x350?text=ERP+Modules+Selection" style="width:100%;border-radius:var(--radius);box-shadow:var(--shadow);">
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================== INSTALLATION GALLERY ===================== -->
+<section>
+    <h2>Successful Installations Across India</h2>
+    <div class="grid">
+        <img src="https://via.placeholder.com/300x220" class="img-box fade">
+        <img src="https://via.placeholder.com/300x220" class="img-box fade">
+        <img src="https://via.placeholder.com/300x220" class="img-box fade">
+        <img src="https://via.placeholder.com/300x220" class="img-box fade">
+        <img src="https://via.placeholder.com/300x220" class="img-box fade">
+        <img src="https://via.placeholder.com/300x220" class="img-box fade">
+    </div>
+</section>
+
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section>
+    <h2>What Our Clients Say</h2>
+    <div class="grid">
+        <div class="card fade">
+            ⭐⭐⭐⭐⭐<br>
+            “ Excellent Chennai-based support. Very reliable ERP. ”
+        </div>
+        <div class="card fade">
+            ⭐⭐⭐⭐⭐<br>
+            “ Inventory tracking improved massively. ”
+        </div>
+        <div class="card fade">
+            ⭐⭐⭐⭐⭐<br>
+            “ Best ERP for manufacturing companies. ”
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================== CONTACT SECTION ===================== -->
+<section>
+    <h2>Talk to an ERP Specialist</h2>
+    <div class="grid">
+        <div class="card fade">
+            <h3>We Serve All Chennai Locations</h3>
+            <ul>
+                <li>OMR</li>
+                <li>Ambattur</li>
+                <li>T Nagar</li>
+                <li>Anna Nagar</li>
+                <li>Guindy</li>
+                <li>Velachery</li>
+            </ul>
+            <p><b>Phone:</b> +91 98765 43210</p>
+        </div>
+
+        <div class="form-card fade">
+            <h3>Send Us a Message</h3>
+            <input type="text" placeholder="Your Name">
+            <input type="text" placeholder="Mobile Number">
+            <input type="text" placeholder="Email">
+            <textarea placeholder="Message" style="width:100%;height:80px;padding:12px;border-radius:var(--radius);border:1px solid var(--border);"></textarea>
+            <button class="btn">Submit</button>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== MAP SECTION ===================== -->
+<section>
+    <div class="fade" style="text-align:center;">
+        <h2>Visit Our Chennai Office</h2>
+        <p style="margin-bottom:20px;font-size:18px;color:var(--sub);">No. 45, OMR IT Expressway, Taramani, Chennai, Tamil Nadu 600113</p>
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248755.7947649773!2d80.06892447631228!3d13.04780780887884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265ea4f7d3361%3A0x6e61a70b6863d433!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1614234567890!5m2!1sen!2sin" 
+            width="100%" 
+            height="400" 
+            style="border:0;border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:25px;" 
+            allowfullscreen="" 
+            loading="lazy"></iframe>
+        <br>
+        <!-- <button class="btn" onclick="openModal()">Get Directions</button> -->
+    </div>
+</section>
+
+<!-- ===================== FINAL CTA ===================== -->
+<div style="text-align:center; padding: 60px 20px; background: var(--primary-dark); color: #fff;">
+    <h2 style="color:#fff; margin-bottom:15px;">Ready to Transform Your Business?</h2>
+    <p style="margin-bottom:30px; color: var(--gradient-top); font-size:18px;">Join 500+ Chennai businesses using BizPlus ERP today.</p>
+    <button class="btn" onclick="openModal()" style="background:var(--accent); color:var(--primary-dark); font-weight:bold; font-size:18px; padding:15px 40px;">Get Started Now</button>
+</div>
+
+<!-- ===================== MODAL FORM ===================== -->
+<div class="modal-overlay" id="modal">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <h3>Get Free ERP Consultation</h3>
+        <input type="text" placeholder="Your Name">
+        <input type="text" placeholder="Phone Number">
+        <input type="text" placeholder="Company Name">
+        <select><option>Select Requirement</option><option>ERP Demo</option><option>ERP Pricing</option><option>Custom Module</option></select>
+        <button class="btn" style="width:100%;">Request Demo</button>
+    </div>
+</div>
+
+<script>
+// Scroll animation
+const items = document.querySelectorAll('.fade');
+function check(){
+    items.forEach(el=>{
+        const rect = el.getBoundingClientRect().top;
+        if(rect < window.innerHeight - 70){
+            el.classList.add('show');
+        }
+    });
+}
+window.addEventListener('scroll',check);
+check();
+
+// Modal Logic
+function openModal() {
+    const modal = document.getElementById('modal');
+    modal.style.display = 'flex';
+    setTimeout(() => modal.classList.add('open'), 10);
+}
+function closeModal() {
+    const modal = document.getElementById('modal');
+    modal.classList.remove('open');
+    setTimeout(() => modal.style.display = 'none', 300);
+}
+window.onclick = function(event) {
+    if (event.target == document.getElementById('modal')) {
+        closeModal();
+    }
+}
+</script>
+
+</body>
+</html>
